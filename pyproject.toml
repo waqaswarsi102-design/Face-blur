@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "face-blur-studio"
+version = "1.0.0"
+description = "Desktop app to automatically detect and blur faces in video files"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "customtkinter>=5.2.0",
+    "opencv-contrib-python>=4.9.0",
+    "insightface>=0.7.3",
+    "onnxruntime>=1.17.0",
+    "numpy>=1.24.0",
+    "Pillow>=10.0.0",
+]
+
+[project.scripts]
+face-blur-studio = "main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]

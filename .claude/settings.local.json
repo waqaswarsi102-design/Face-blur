@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python -c \"import customtkinter; print\\(customtkinter.__file__\\)\")",
+      "PowerShell(python -c \"import insightface; print\\(insightface.__file__\\)\" 2>$null)",
+      "PowerShell(python -c \"import cv2; print\\(cv2.__file__\\)\")",
+      "PowerShell(py *)",
+      "PowerShell($f = Get-Item \"C:\\\\xampp\\\\htdocs\\\\tools\\\\FREEQURAN-FACE-BLUR\\\\face_blur_studio\\\\dist\\\\FaceBlurStudio.exe\"; \"Size: $\\([math]::Round\\($f.Length / 1MB, 1\\)\\) MB\"; \"Path: $\\($f.FullName\\)\")"
+    ]
+  }
+}
